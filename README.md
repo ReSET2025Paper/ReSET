@@ -9,6 +9,7 @@ Learning From Humans to Rearrange Initial States</h1>
 <div align="center">
     <a href="https://reset2025paper.github.io"><img src="https://img.shields.io/static/v1?label=Project%20Page&message=Website&color=blue"></a> &ensp;
     <a href="https://arxiv.org/abs/2509.18043"><img src="https://img.shields.io/static/v1?label=Paper&message=Arxiv&color=red"></a> &ensp; 
+    <a href="https://opensource.org/licenses/MIT"><img src="https://img.shields.io/badge/License-MIT-yellow.svg" alt="License: MIT"></a>
 </div>
 
 
